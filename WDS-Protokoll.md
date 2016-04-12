@@ -1,7 +1,10 @@
 ## WDSNBP
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+
+
+| Wert          | Beschreibung  |
+| ------------- |:-------------:|
+| 1             | right-aligned |
+| 3             | centered      |
+| 5             | are neat      |
