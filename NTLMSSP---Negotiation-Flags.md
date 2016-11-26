@@ -28,7 +28,7 @@ Flags marked as "unidentified" or "unknown" in the table below are outside the r
 | 0x00100000    | NTLMSSP_NEGOTIATE_ACCEPT |  |
 | 0x00200000    | NTLMSSP_REQUEST_NON_NT_SESSION_KEY | Requests a key generation based on the user's password. |
 | 0x00400000    | NTLMSSP_NEGOTIATE_TARGET_INFO | Indicates that the **TargetInfo** fields in the **CHALLENGE_MESSAGE** are populated. |
-| 0x02000000    | NTLMSSP_NEGOTIATE_VERSION | Requests the protocol version number. |
+| 0x02000000    | NTLMSSP_NEGOTIATE_VERSION | Requests the protocol version number. (For debugging purposes only!) |
 | 0x20000000    | NTLMSSP_NEGOTIATE_128 | Requests 128-bit session key negotiation. |
 | 0x40000000    | NTLMSSP_NEGOTIATE_KEY_EXCH  | Requests an explicit key exchange. |
 | 0x80000000    | NTLMSSP_NEGOTIATE_56 | Requests 56-bit encryption. |
