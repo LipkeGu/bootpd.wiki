@@ -4,7 +4,7 @@ Flags marked as "unidentified" or "unknown" in the table below are outside the r
 
 
 | Flags         | Alt Name  | Description |
-| ------------- |:---------:| ----------- |
+|:------------- |:--------- |:----------- |
 | 0x00000001    | NTLMSSP_NEGOTIATE_UNICODE | Indicates that Unicode strings are supported for use in security buffer data. |
 | 0x00000002    | NTLMSSP_NEGOTIATE_OEM | Indicates that OEM strings are supported for use in security buffer data. |
 | 0x00000004    | NTLMSSP_REQUEST_TARGET | A **TargetName** field of the **CHALLENGE_MESSAGE** MUST be supplied. |
