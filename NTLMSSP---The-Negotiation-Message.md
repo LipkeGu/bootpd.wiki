@@ -8,7 +8,7 @@ Embedded in a Application Message like SMB (Server Message Block).
 | ------ | ----------- | ------- |  ------- |
 | 0 | Signature | ASCII String | "NTLMSSP\0" (0x4E544C4D53535000) |
 | 8 | MessageType | uint32 | 0x01000000 |
-| 12 | Flags | uint32 (LE) | 0x178608A0 |
+| 12 | [Negotiation Flags](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---Negotiation-Flags) | uint32 (LE) | 0x178608A0 |
 > Offsets are **RELATED** from the **start** of the "NTLMSSP\0" string.
 
 ### Example of a embedded NTLMSSP Negotiate Message
@@ -25,4 +25,4 @@ In this Example the Offsets are shifted by 8 bytes. This means that the NTLMSSP 
 | 4 | The Length of the embedded NTLMSSP Packet | uint32 | 0x20000000 |
 | 8 | Signature | ASCII String | "NTLMSSP\0" (0x4E544C4D53535000) |
 | 16 | MessageType | uint32 | 0x01000000 |
-| 24 | Flags | uint32 (LE) | 0x178608A0 |
+| 24 | [Negotiation Flags](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---Negotiation-Flags) | uint32 (LE) | 0x178608A0 |
