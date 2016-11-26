@@ -13,8 +13,8 @@ Embedded in a Application Message like SMB (Server Message Block).
 
 ### Example of a embedded NTLMSSP Negotiate Message
 
-The Message in this REAL Example is embedded in Application Message Protocol.
-The Offsets are shifted to 8 bytes.
+The Message in this REAL Example is embedded in a Application Message Protocol.
+In this Example the Offsets are shifted by 8 bytes. This means that the NTLMSSP Packet starts in this Example at Offset 8
 
 ```
 814E454720000000 - 4E544C4D5353500001000000178608A0 - .NEG ... - NTLMSSP..........
