@@ -13,3 +13,7 @@ This message allows the client to specify its supported NTLM options to the serv
 | 24 | Supplied Workstation (Optional) | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
 | 32 | OS Version Structure (Optional) | uint8, uint8, uint16, uint32 | [Major], [Minor], [Build], [NTLMSSP Version] |
 | ... | ... | ... | ... |
+
+### The "Type 2 Message" (CHALLENGE)
+The Type 2 message is sent by the server to the client in response to the client's Type 1 message. It serves to complete the negotiation of options with the client and also provides a challenge to the client.
+It may optionally contain information about the authentication target.
