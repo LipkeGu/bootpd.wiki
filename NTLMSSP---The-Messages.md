@@ -7,7 +7,7 @@ This message allows the client to specify its supported NTLM options to the serv
 | Offset | Description | Type | Content |
 | ------ | ----------- | ------- |  ------- |
 | 0 | Signature | ASCII String | "NTLMSSP\0" (0x4E544C4D53535000) |
-| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---The-Messages) | uint32 | 0x01000000 |
+| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP-----MessagesTypes) | uint32 | 0x01000000 |
 | 12 | [Negotiation Flags](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---Negotiation-Flags) | uint32 (LE) | 0x178608A0 |
 | 16 | Supplied Domain (Optional) | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
 | 24 | Supplied Workstation (Optional) | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
@@ -21,7 +21,7 @@ It may optionally contain information about the authentication target.
 | Offset | Description | Type | Content |
 | ------ | ----------- | ------- |  ------- |
 | 0 | Signature | ASCII String | "NTLMSSP\0" (0x4E544C4D53535000) |
-| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---The-Messages) | uint32 | 0x02000000 |
+| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP-----MessagesTypes) | uint32 | 0x02000000 |
 | 12 | Target Name | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
 | 20 | [Negotiation Flags](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---Negotiation-Flags) | uint32 (LE) | 0x178608A0 |
 | 24 | Challenge | uint64 | 0xabcdef0123456789 |
@@ -37,7 +37,7 @@ The Type 3 message is the final step in authentication. This message contains th
 | Offset | Description | Type | Content |
 | ------ | ----------- | ------- |  ------- |
 | 0 | Signature | ASCII String | "NTLMSSP\0" (0x4E544C4D53535000) |
-| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP---The-Messages) | uint32 | 0x02000000 |
+| 8 | [Message Type](https://github.com/LipkeGu/bootpd/wiki/NTLMSSP-----MessagesTypes) | uint32 | 0x02000000 |
 | 12 | LM/LMv2 Response | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
 | 20 | NTLM/NTLMv2 Response | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
 | 28 | Target Name | uint16, uint16, uint32 | [Length], [MaxLength], [Offset] |
