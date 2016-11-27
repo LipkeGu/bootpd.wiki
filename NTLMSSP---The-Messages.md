@@ -1,4 +1,4 @@
-### The NTLMSSP Type 1 Message (NEGOTIATE)
+### The "Type 1 Message" (NEGOTIATE)
 The **NEGOTIATE_MESSAGE** defines an NTLM Negotiate message that is sent from the client to the server.
 This message allows the client to specify its supported NTLM options to the server.
 
