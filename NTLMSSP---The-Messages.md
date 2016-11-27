@@ -1,8 +1,8 @@
+### The NTLMSSP Type 1 Message (NEGOTIATE)
 The **NEGOTIATE_MESSAGE** defines an NTLM Negotiate message that is sent from the client to the server.
 This message allows the client to specify its supported NTLM options to the server.
-> Offsets are always **RELATED** from the **START** of the "NTLMSSP\0" string.
 
-### The NTLMSSP Type 1 Message (NEGOTIATE)
+> Offsets are always **RELATED** from the **START** of the "NTLMSSP\0" string.
 
 | Offset | Description | Type | Content |
 | ------ | ----------- | ------- |  ------- |
